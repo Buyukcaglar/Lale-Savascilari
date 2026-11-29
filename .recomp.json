@@ -1,0 +1,65 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "İstanbul Efsaneleri: Lale Savaşçıları",
+  "wikidata": "Q8080235",
+  "system": "PC (DOS)",
+  "type": [
+    "decomp",
+    "port"
+  ],
+  "original": [
+    {
+      "region": "Turkey",
+      "revision": "CD edition (1996), IST.EXE of 1996-11-10, redump.org 91232"
+    },
+    {
+      "region": "Turkey",
+      "revision": "2005 re-release, IST.EXE of 2005-02-08"
+    }
+  ],
+  "project": "Lale Savaşçıları 64bit (Lale64)",
+  "status": "released",
+  "targets": [
+    "Windows",
+    "macOS"
+  ],
+  "toolchain": [
+    "Ghidra",
+    "SDL3"
+  ],
+  "approach": "IST.EXE decompiled to annotated, portable C aiming at 1:1 fidelity, running natively on SDL3; both editions' behaviour reproduced",
+  "maintainers": [
+    {
+      "name": "Onur BUYUKCAGLAR",
+      "link": "https://github.com/Buyukcaglar"
+    }
+  ],
+  "links": [
+    {
+      "label": "RecompLauncher",
+      "url": "https://recomplauncher.com"
+    },
+    {
+      "label": "RecompStore developer page",
+      "url": "https://recompstore.com/dev/buyukcaglar"
+    }
+  ],
+  "launchers": [
+    {
+      "path": "recomplauncher.json",
+      "format": "RecompLauncher"
+    },
+    {
+      "path": "launcher/launcher.json",
+      "format": "sp00nznet recomp-launcher"
+    }
+  ],
+  "tags": [
+    "turkish",
+    "dos",
+    "rpg",
+    "decompilation",
+    "sdl3"
+  ],
+  "notes": "v1.0: Windows x64 and macOS. Takes the game from your own copy: the CD in a drive, a disc image (.cue/.bin, .iso, .chd), the Level magazine January 1998 cover CD, or the folder of the 2005 release; CD music from the disc's audio tracks, 2005 music from DEMO.AMF. Optional 4K upscaled video pack. README and documentation in Turkish and English."
+}
